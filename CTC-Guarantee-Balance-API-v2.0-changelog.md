@@ -5,4 +5,5 @@ Learn about API features, enhancements, fixes, breaking changes, deprecations, a
 
 - [CTC Guarantee Balance API v2.0](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-guarantee-balance/2.0) (Beta) is now available for testing:
   - it supports only NCTS phase 5
-- You can use the [Get a balance](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-guarantee-balance/2.0/oas/page#operation/getGuaranteeBalance) endpoint to get the balance associated with a guarantee reference number (GRN)
+  - for information about testing the API, see [CTC Guarantee Balance API phase 5 service guide](https://developer.service.hmrc.gov.uk/guides/ctc-guarantee-balance-phase5-service-guide/)
+- You can use the [Get a balance](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-guarantee-balance/2.0/oas/page#operation/getGuaranteeBalance) endpoint to get the balance associated with a guarantee reference number (GRN).
