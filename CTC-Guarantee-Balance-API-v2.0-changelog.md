@@ -1,5 +1,10 @@
 Learn about API features, enhancements, fixes, breaking changes, deprecations, and documentation changes.
 
+## 21 September 2023
+### Features
+
+- An HTTP status code 400 error (`INVALID_GUARANTEE_TYPE`) is now returned if you request a balance for an unsupported guarantee type.
+
 ## 27 February 2023
 ### Features
 
